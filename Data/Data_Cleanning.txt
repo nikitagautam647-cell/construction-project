@@ -1,0 +1,7 @@
+what is Data cleanning:-
+
+1. The second step of analytics is Data Cleanning .
+2. The Data Cleanning is the procees to identify the dataset mistakes.
+3. The Data Cleanning is the identify missing values,incorrect datatype,null values etc.
+4. The Data will be clean that the process is that a correct all the mistakes in dataset.
+5. After the Data Cleanning it is start the graphycial representation. 

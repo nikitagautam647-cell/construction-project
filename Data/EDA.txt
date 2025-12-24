@@ -1,0 +1,4 @@
+1. The EDA is stands for Exploratory Data Analytics.
+2. The Eda is use for Staticstic Representaion in data analytics.
+3. The helps to easily understand the data and help to make a decision.
+

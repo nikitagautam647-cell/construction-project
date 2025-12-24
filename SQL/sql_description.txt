@@ -1,0 +1,5 @@
+1. sql stands fro structure quary language use to Intract with database
+2. 4th generation language
+3. dsl domain specific language
+4. declaration language 
+5. this language works to understand dataset
